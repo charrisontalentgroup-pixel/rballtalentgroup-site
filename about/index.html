@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<style>
+<style>.h1{display:block;font-size:2em;font-weight:bold;margin-block:.67em}
   :root{
     --ink:#0e0d0b;
     --brass:#b8935a;
@@ -51,7 +51,8 @@
   ul{list-style:none;}
   button{font:inherit; background:none; border:none; cursor:pointer; color:inherit;}
   .wrap{max-width:1220px; margin:0 auto; padding:0 32px;}
-  h1,h2,h3{font-family:'Fraunces', serif; font-weight:500; letter-spacing:-0.01em; color:var(--ink);}
+  h1,h2,h3,
+  .h1{font-family:'Fraunces', serif; font-weight:500; letter-spacing:-0.01em; color:var(--ink);}
   :focus-visible{outline:2px solid var(--teal); outline-offset:3px;}
 
   /* ---------- Header / nav ---------- */
@@ -102,7 +103,8 @@
   .hero .hero-lines{position:absolute; inset:0; opacity:0.5;}
   .hero .wrap{position:relative; max-width:760px;}
   .hero-eyebrow{color:var(--brass-deep); font-size:14px; margin-bottom:18px; font-family:'Fraunces', serif; font-style:italic; font-weight:400;}
-  .hero h1{color:var(--ink); font-size:clamp(34px, 4.6vw, 54px); line-height:1.1; font-weight:500; max-width:16ch;}
+  .hero h1,
+  .hero .h1{color:var(--ink); font-size:clamp(34px, 4.6vw, 54px); line-height:1.1; font-weight:500; max-width:16ch;}
   .hero p{margin-top:20px; color:var(--charcoal-soft); font-size:17px; max-width:46ch;}
   .hero-ctas{display:flex; gap:14px; margin-top:34px; flex-wrap:wrap;}
   .btn{display:inline-flex; align-items:center; justify-content:center; padding:14px 26px; font-size:14.5px; font-weight:600; border:1px solid transparent; white-space:nowrap; border-radius:5px;}
@@ -236,7 +238,8 @@
   .page-hero .wrap{position:relative; max-width:780px;}
   .crumb{font-size:13px; color:var(--charcoal-soft); margin-bottom:16px;}
   .crumb a{color:var(--teal); font-weight:600;}
-  .page-hero h1{font-size:clamp(30px,4vw,44px); line-height:1.12; max-width:19ch;}
+  .page-hero h1,
+  .page-hero .h1{font-size:clamp(30px,4vw,44px); line-height:1.12; max-width:19ch;}
   .page-hero p{margin-top:16px; color:var(--charcoal-soft); font-size:16px; max-width:54ch;}
   .page-hero .hero-ctas{margin-top:26px;}
 
@@ -353,7 +356,8 @@
   }
 </style>
 
-<style id="seo-v2">:where(img[width][height]){height:auto}.faq{padding:72px 0;background:#fff}.faq .wrap{max-width:860px}.faq h2{margin-bottom:22px}.faq details{border-top:1px solid rgba(0,0,0,.12);padding:18px 0}.faq details:last-of-type{border-bottom:1px solid rgba(0,0,0,.12)}.faq summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";color:var(--brass-deep,#8c6a38);font-size:22px;line-height:1}.faq details[open] summary:after{content:"\2212"}.faq details p{margin:12px 0 0;color:var(--charcoal-soft,#444);line-height:1.65}.post-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px;margin-top:26px}.post-card{display:block;background:#fff;border:1px solid rgba(0,0,0,.1);border-top:3px solid var(--brass,#b08a4a);padding:24px;border-radius:4px;color:inherit;text-decoration:none;transition:transform .15s}.post-card:hover{transform:translateY(-2px)}.post-card .k{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--brass-deep,#8c6a38);font-weight:600}.post-card h3{font-size:20px;margin:10px 0 8px}.post-card p{font-size:15px;color:var(--charcoal-soft,#444);margin:0}.article{padding:56px 0 80px;background:#fff}.article .wrap{max-width:760px}.article p,.article li{font-size:17px;line-height:1.75}.article p{margin:0 0 16px}.article li{margin:0 0 8px}.article h2{margin:38px 0 12px;font-size:clamp(22px,2.4vw,28px)}.article ul,.article ol{padding-left:22px}.article .meta{font-size:14px;color:var(--charcoal-soft,#555);margin-bottom:8px}.cta-box{margin-top:40px;padding:28px;background:var(--ivory,#f8f5ee);border-left:4px solid var(--brass,#b08a4a)}.jobs-list{display:grid;gap:14px;margin-top:24px}.job-row{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:#fff;border:1px solid rgba(0,0,0,.1);padding:18px 22px;border-radius:4px;color:inherit;text-decoration:none}.job-row:hover{border-color:var(--brass,#b08a4a)}.job-row b{font-size:17px}.job-row span{font-size:14px;color:var(--charcoal-soft,#555)}.job-filter{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.job-filter select,.job-filter input{padding:10px 12px;border:1px solid rgba(0,0,0,.2);border-radius:4px;font:inherit}.btn-solid{display:inline-block;background:var(--ink,#111);color:#fff;padding:13px 22px;border-radius:3px;text-decoration:none;font-weight:600}.btn-solid:hover{background:var(--brass-deep,#8c6a38)}</style></head>
+<style id="seo-v2">:where(img[width][height]){height:auto}.faq{padding:72px 0;background:#fff}.faq .wrap{max-width:860px}.faq h2{margin-bottom:22px}.faq details{border-top:1px solid rgba(0,0,0,.12);padding:18px 0}.faq details:last-of-type{border-bottom:1px solid rgba(0,0,0,.12)}.faq summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";color:var(--brass-deep,#8c6a38);font-size:22px;line-height:1}.faq details[open] summary:after{content:"\2212"}.faq details p{margin:12px 0 0;color:var(--charcoal-soft,#444);line-height:1.65}.post-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px;margin-top:26px}.post-card{display:block;background:#fff;border:1px solid rgba(0,0,0,.1);border-top:3px solid var(--brass,#b08a4a);padding:24px;border-radius:4px;color:inherit;text-decoration:none;transition:transform .15s}.post-card:hover{transform:translateY(-2px)}.post-card .k{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--brass-deep,#8c6a38);font-weight:600}.post-card h3{font-size:20px;margin:10px 0 8px}.post-card p{font-size:15px;color:var(--charcoal-soft,#444);margin:0}.article{padding:56px 0 80px;background:#fff}.article .wrap{max-width:760px}.article p,.article li{font-size:17px;line-height:1.75}.article p{margin:0 0 16px}.article li{margin:0 0 8px}.article h2{margin:38px 0 12px;font-size:clamp(22px,2.4vw,28px)}.article ul,.article ol{padding-left:22px}.article .meta{font-size:14px;color:var(--charcoal-soft,#555);margin-bottom:8px}.cta-box{margin-top:40px;padding:28px;background:var(--ivory,#f8f5ee);border-left:4px solid var(--brass,#b08a4a)}.jobs-list{display:grid;gap:14px;margin-top:24px}.job-row{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:#fff;border:1px solid rgba(0,0,0,.1);padding:18px 22px;border-radius:4px;color:inherit;text-decoration:none}.job-row:hover{border-color:var(--brass,#b08a4a)}.job-row b{font-size:17px}.job-row span{font-size:14px;color:var(--charcoal-soft,#555)}.job-filter{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.job-filter select,.job-filter input{padding:10px 12px;border:1px solid rgba(0,0,0,.2);border-radius:4px;font:inherit}.btn-solid{display:inline-block;background:var(--ink,#111);color:#fff;padding:13px 22px;border-radius:3px;text-decoration:none;font-weight:600}.btn-solid:hover{background:var(--brass-deep,#8c6a38)}</style><style>h1.hero-eyebrow.hero-eyebrow{color:var(--brass-deep);font-size:14px;margin:0 0 18px;font-family:'Fraunces',serif;font-style:italic;font-weight:400;line-height:inherit;letter-spacing:normal;max-width:none}</style>
+</head>
 <body>
 
 <header>
@@ -427,7 +431,8 @@
   <div class="wrap with-photo">
     <div>
       <div class="crumb"><a href="/">Home</a> / About</div>
-      <h1>Boutique by design, not by size limits.</h1>
+      <h1 class="hero-eyebrow">About R. Ball Talent Group, clinical research recruiters</h1>
+      <div class="h1">Boutique by design, not by size limits.</div>
       <p>A small firm that works one specialty in depth, instead of a big firm working every specialty at a surface level.</p>
     </div>
     <div class="hero-photo"><img src="/images/clinical-research-professional-at-work.webp" alt="Clinical researcher at work" width="700" height="933" decoding="async" loading="eager"></div>
@@ -605,7 +610,7 @@
       </div>
     </div>
   </div>
-<p style="text-align: center; font-size: 12px; opacity: 0.6; margin: 8px 0px 0px;">v2.1</p></footer>
+<p style="text-align: center; font-size: 12px; opacity: 0.6; margin: 8px 0px 0px;">v2.2</p></footer>
 <script>
   var burgerBtn = document.getElementById('burgerBtn');
   var primaryNav = document.getElementById('primaryNav');
