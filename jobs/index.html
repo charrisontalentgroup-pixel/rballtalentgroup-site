@@ -456,9 +456,9 @@ function detail(j){var L=loc(j.location);var desc=j.description||ROLE_TEXT[(j.ti
  document.title=j.title+' Job in '+j.location+' | R. Ball';
  var md=document.querySelector('meta[name=description]');if(md)md.content=j.title+' job in '+j.location+'. '+(j.type||'')+' through R. Ball Talent Group, boutique clinical research recruiting. Apply today.';
  var cn=document.querySelector('link[rel=canonical]');if(cn)cn.href=location.origin+'/jobs/?role='+j.slug;
- box.innerHTML='<div class="article" style="padding:0"><h2 style="margin-top:0">About this role</h2><p>'+esc(desc)+'</p><h2>Details</h2><ul><li><b>Location:</b> '+esc(j.location)+'</li>'+(j.type?'<li><b>Placement type:</b> '+esc(j.type)+'</li>':'')+(j.client?'<li><b>Employer type:</b> '+esc(j.client)+'</li>':'')+(j.specialty?'<li><b>Area:</b> '+esc(j.specialty)+'</li>':'')+'</ul><div class="cta-box"><h3 style="margin-top:0">Interested?</h3><p>Send your resume and mention this role. A recruiter will follow up with full details.</p><a class="btn-solid" href="/candidates/#submit-resume">Apply for this role</a> &nbsp; <a href="/jobs/">See all open jobs</a></div></div>';
+ box.innerHTML='<div class="article" style="padding:0"><h2 style="margin-top:0">About this role</h2><p>'+esc(desc)+'</p><h2>Details</h2><ul><li><b>Location:</b> '+esc(j.location)+'</li>'+(j.type?'<li><b>Placement type:</b> '+esc(j.type)+'</li>':'')+(j.client?'<li><b>Employer type:</b> '+esc(j.client)+'</li>':'')+(j.specialty?'<li><b>Area:</b> '+esc(j.specialty)+'</li>':'')+(j.salary?'<li><b>Pay range:</b> '+esc(j.salary)+'</li>':'')+'</ul><div class="cta-box"><h3 style="margin-top:0">Interested?</h3><p>Send your resume and mention this role. A recruiter will follow up with full details.</p><a class="btn-solid" href="/candidates/#submit-resume">Apply for this role</a> &nbsp; <a href="/jobs/">See all open jobs</a></div></div>';
  if(j.dateposted&&j.description){var et=/contract|interim|temp/i.test(j.type)?'CONTRACTOR':'FULL_TIME';var ld={'@context':'https://schema.org','@type':'JobPosting','title':j.title,'description':'<p>'+esc(j.description)+'</p>','datePosted':j.dateposted,'employmentType':et,'hiringOrganization':{'@type':'Organization','name':'R. Ball Talent Group','sameAs':location.origin+'/','logo':location.origin+'/images/r-ball-talent-group-logo.png'},'directApply':false,'identifier':{'@type':'PropertyValue','name':'R. Ball Talent Group','value':j.slug}};
-  if(j.validthrough)ld.validThrough=j.validthrough;if(j.salary){var n=parseFloat(String(j.salary).replace(/[^0-9.]/g,''));if(n)ld.baseSalary={'@type':'MonetaryAmount','currency':'USD','value':{'@type':'QuantitativeValue','value':n,'unitText':n<500?'HOUR':'YEAR'}}}
+  if(j.validthrough)ld.validThrough=j.validthrough;if(j.salary){var p=(String(j.salary).replace(/,/g,'').match(/\d+(\.\d+)?/g)||[]).map(Number);if(p.length){var q={'@type':'QuantitativeValue','unitText':p[0]<500?'HOUR':'YEAR'};if(p.length>1){q.minValue=p[0];q.maxValue=p[1]}else q.value=p[0];ld.baseSalary={'@type':'MonetaryAmount','currency':'USD','value':q}}}
   if(/remote/i.test(j.location)){ld.jobLocationType='TELECOMMUTE';ld.applicantLocationRequirements={'@type':'Country','name':'USA'}}else if(L){ld.jobLocation={'@type':'Place','address':{'@type':'PostalAddress','addressLocality':L.city,'addressRegion':L.st,'addressCountry':'US'}}}
   var s=document.createElement('script');s.type='application/ld+json';s.text=JSON.stringify(ld);document.head.appendChild(s)}
 }
@@ -512,7 +512,7 @@ function detail(j){var L=loc(j.location);var desc=j.description||ROLE_TEXT[(j.ti
       </div>
     </div>
   </div>
-<p style="text-align: center; font-size: 12px; opacity: 0.9; margin: 8px 0px 0px;">v2.5</p></footer>
+<p style="text-align: center; font-size: 12px; opacity: 0.9; margin: 8px 0px 0px;">v2.6</p></footer>
 <script>
   var burgerBtn = document.getElementById('burgerBtn');
   var primaryNav = document.getElementById('primaryNav');
